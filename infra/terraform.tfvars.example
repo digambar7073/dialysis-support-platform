@@ -1,0 +1,7 @@
+aws_region          = "ap-south-1"
+project_name        = "dialysis-support"
+db_username         = "<db_username>"
+db_password         = "<db_password>"
+jwt_secret_key      = "<your_jwt_secret>"
+razorpay_key_id     = "<razorpay_key_id>"
+razorpay_key_secret = "<razorpay_key_secret>"
